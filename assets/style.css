@@ -74,6 +74,16 @@ footer .wrap{position:relative}
 .end a{padding-block:8px}
 .end span{padding-block:8px}
 
+.doc-top{background:var(--night);padding-block:14px}
+.doc-top .brand{display:inline-block}
+.doc{padding-block:56px 88px}
+.doc>*{max-width:68ch}
+.doc h1{font-size:clamp(40px,5.5vw,68px);margin-bottom:28px}
+.doc h2{font-size:clamp(24px,2.6vw,32px);margin:44px 0 12px}
+.doc p+p{margin-top:12px}
+.doc a{color:#164fc8;overflow-wrap:anywhere}
+.doc-end{padding-block:24px}
+
 @media(max-width:860px){
   .hero{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:104px;padding-bottom:48px;min-height:0}
   .pitch p{font-size:17px;margin:16px 0 0}
