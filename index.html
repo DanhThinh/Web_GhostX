@@ -1,12 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GhostX Studio</title>
+<title>GhostX Studio, game mobile từ Hà Nội</title>
+<meta name="description" content="GhostX làm game giải đố cho điện thoại. Nova Smash: Number Puzzle sắp ra mắt. Chơi thử một màn ngay trên trang.">
+<link rel="canonical" href="https://ghostxstudio.io.vn/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GhostX Studio">
+<meta property="og:description" content="Game mobile từ Hà Nội. Chơi thử một màn ngay trên trang.">
+<meta property="og:url" content="https://ghostxstudio.io.vn/">
+<meta property="og:image" content="https://ghostxstudio.io.vn/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8fd3ee">
+<link rel="icon" href="assets/ghost.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body style="font-family:sans-serif;text-align:center;padding:20vh 20px">
-<h1>GhostX Studio</h1>
-<p><a href="https://danhthinh.github.io/game-privacy-policy/">Privacy Policy</a></p>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ghost" viewBox="0 0 64 64"><path fill="#fff" stroke="#14213d" stroke-width="4" stroke-linejoin="round" d="M7 31a25 25 0 0 1 50 0v28l-8.3-6-8.4 6-8.3-6-8.3 6-8.4-6L7 59Z"/><circle cx="23" cy="26" r="4.5" fill="#14213d"/><path stroke="#14213d" stroke-width="4.5" stroke-linecap="round" d="m36.5 21.5 9 9m0-9-9 9"/></symbol></svg>
+
+<header class="top">
+  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#ghost"/></svg>GhostX</a>
+  <nav aria-label="Điều hướng" data-en-label="Navigation">
+    <a href="#game" data-en="Game">Game</a>
+    <a href="#nguoi-lam" data-en="Who">Người làm</a>
+    <a href="#lien-he" data-en="Contact">Liên hệ</a>
+  </nav>
+  <button class="lang" id="lang" type="button" lang="en" aria-label="Switch to English">EN</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="pitch">
+    <h1 data-en="Mobile games from&nbsp;Hanoi">Game mobile từ&nbsp;Hà&nbsp;Nội</h1>
+    <p data-en="GhostX makes puzzle games for phones. Try one here: drag the ghost over the numbers, grow big enough, and smash the wall.">GhostX làm game giải đố cho điện thoại. Chơi thử ngay đây: kéo con ma qua các ô số, lớn đủ rồi phá tường.</p>
+    <a class="btn" href="#game" data-en="See Nova Smash">Xem Nova Smash</a>
+  </div>
+
+  <div class="play">
+    <div class="wall" id="wall" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b id="goal">16</b></div>
+    <div class="board" id="board" tabindex="0" role="application" aria-label="Màn chơi thử. Dùng phím mũi tên để di chuyển." data-en-label="Playable level. Use the arrow keys to move." aria-describedby="say">
+      <div class="cells" id="cells"></div>
+      <svg class="trail" id="trail" aria-hidden="true"><polyline fill="none"/></svg>
+      <div class="me" id="me"><svg aria-hidden="true"><use href="#ghost"/></svg><b id="val">2</b></div>
+    </div>
+    <div class="bar">
+      <p id="say" aria-live="polite"></p>
+      <button class="btn small" id="again" type="button"></button>
+    </div>
+  </div>
+</section>
+
+<section class="nova" id="game">
+  <img class="key" src="assets/nova-key.webp" width="1600" height="800" alt="Nova Smash: Number Puzzle, nhân vật đội mũ thợ mỏ vung búa pha lê phá tường đá" data-en-alt="Nova Smash: Number Puzzle, a mascot in a miner's helmet swinging a crystal hammer into a rock wall">
+  <div class="wrap nova-in">
+    <div>
+      <h2>Nova Smash: Number&nbsp;Puzzle</h2>
+      <p class="state" data-en="Number puzzle. Coming soon.">Giải đố số. Sắp ra mắt.</p>
+      <p data-en="The level at the top of this page uses its core rule. The full game adds ink to ration, gates that only let small numbers through, tiles that double or halve you, and four boosters for when you get stuck.">Màn chơi thử ở đầu trang dùng luật gốc của game này. Bản đầy đủ có thêm lượng mực phải tính, cổng chỉ cho số nhỏ đi qua, ô nhân đôi, ô chia đôi và bốn trợ giúp khi bí.</p>
+      <p data-en="Every win earns a piece of a picture for your album.">Mỗi màn thắng cho bạn một mảnh tranh để ghép vào bộ sưu tập.</p>
+    </div>
+    <div class="shots">
+      <img src="assets/nova-play.webp" width="480" height="854" loading="lazy" alt="Màn 28: đường kéo đang ở số 32, tường cần 78" data-en-alt="Level 28: the path is at 32, the wall needs 78">
+      <img src="assets/nova-win.webp" width="480" height="854" loading="lazy" alt="Màn hình thắng" data-en-alt="Win screen">
+      <img src="assets/nova-gallery.webp" width="480" height="854" loading="lazy" alt="Bộ sưu tập tranh ghép" data-en-alt="Picture gallery">
+    </div>
+  </div>
+</section>
+
+<section class="who" id="nguoi-lam">
+  <div class="wrap who-in">
+    <img src="assets/thinh.webp" width="402" height="402" loading="lazy" alt="Nguyễn Danh Thịnh">
+    <div>
+      <h2>Nguyễn Danh Thịnh</h2>
+      <p data-en="GhostX is the studio of Thịnh, a Unity Developer with almost four years in mobile games and work on 14 titles for Android and iOS.">GhostX là studio của Thịnh, Unity Developer với gần 4 năm làm game mobile và 14 game đã tham gia phát triển trên Android và iOS.</p>
+      <a class="btn" href="profile.html" data-en="View portfolio (Vietnamese)">Xem hồ sơ cá nhân</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="lien-he">
+  <div class="wrap">
+    <h2 data-en="Contact">Liên hệ</h2>
+    <p data-en="For publishing, collaboration, or feedback on a game, send an email.">Hợp tác, phát hành hay góp ý về game, bạn gửi email nhé.</p>
+    <a class="mail" href="mailto:thinhnd.271101@gmail.com">thinhnd.271101@gmail.com</a>
+    <div class="end"><span>GhostX Studio</span><a href="https://danhthinh.github.io/game-privacy-policy/" data-en="Privacy Policy">Chính sách quyền riêng tư</a></div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
 </body>
 </html>
