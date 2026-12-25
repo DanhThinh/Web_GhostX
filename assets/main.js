@@ -23,7 +23,7 @@ const TEXT = {
     win: 'Wall smashed!',
     all: 'You smashed all three walls.',
     again: 'Restart', next: 'Next level', first: 'Start over',
-    lang: 'VI', langLabel: 'Chuyển sang tiếng Việt', title: 'GhostX Studio, mobile games from Hanoi',
+    lang: 'VI', langLabel: 'Chuyển sang tiếng Việt', title: 'GhostX Games, mobile games from Hanoi',
   },
 };
 let lang = 'vi';
@@ -64,7 +64,7 @@ const tile = ([r, c]) => LEVELS[level].grid[r][c];
 const same = (a, b) => a[0] === b[0] && a[1] === b[1];
 const cellAt = ([r, c]) => cells.children[r * N + c];
 const value = () => path.slice(1).reduce((v, p) => { const t = tile(p); return t === 'x2' ? v * 2 : v + t; }, START);
-const color = t => t === 'x2' ? '#ffd23f' : t === 0 ? '' : t <= 2 ? '#fff3d6' : t <= 4 ? '#ffb25e' : t <= 6 ? '#ff8f9c' : '#c79bff';
+const color = t => t === 'x2' ? '#ff8a4c' : t === 0 ? '' : t <= 2 ? '#e6eeff' : t <= 4 ? '#8cc4ff' : t <= 6 ? '#ffb48f' : '#b9a5ff';
 const block = (p, v) => tile(p) === 'R' ? 'rock' : typeof tile(p) === 'number' && tile(p) > v ? 'big' : null;
 const around = ([r, c]) => [[r - 1, c], [r, c - 1], [r, c + 1], [r + 1, c]].filter(p => p.every(x => x >= 0 && x < N));
 
